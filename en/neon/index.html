@@ -215,7 +215,7 @@ h2 .grad { background: var(--neon); -webkit-background-clip: text; background-cl
 
 /* Trabajos */
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 26px); }
-.grid-extra { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 3.16fr); align-items: start; }
+.grid-extra { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
 @media (max-width: 860px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-extra .card.wide { grid-column: 1 / -1; }
@@ -423,12 +423,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <span class="kicker mono">Portfolio</span>
         <h2>Work</h2>
         <svg class="wave h2-wave" viewBox="0 0 240 40" aria-hidden="true"><path d="M6 20 C 26 2, 46 2, 66 20 S 106 38, 126 20 S 166 2, 186 20 S 226 38, 234 26" fill="none" stroke="url(#neon)" stroke-width="8" stroke-linecap="round"/></svg>
-        <p>Tap the sound icon on any video to listen. The ads are in English; the rest are in Spanish, but the editing speaks for itself.</p>
+        <p>Tap the sound icon on any video to listen. Some are in English and some in Spanish, but the editing speaks for itself.</p>
       </div>
       <div class="grid" id="grid"></div>
       <div class="subhead">
         <h3>More work</h3>
-        <span class="mono">Sketch · motion · 16:9</span>
+        <span class="mono">Ads · storytelling · motion</span>
       </div>
       <div class="grid grid-extra" id="grid-extra"></div>
     </div>
@@ -510,17 +510,17 @@ const TXT_COPIAR = "Copy", TXT_COPIADO = "Copied";
 const VIDEO_PRESENTACION = "../../media/presentacion.mp4";
 // color: magenta | violet | cyan (brillo de la tarjeta y de su etiqueta)
 const TRABAJOS = [
-  { poster: "../../media/poster-ad-1.jpg", video: "../../media/ad-lovanar-1.mp4", color: "magenta", tipo: "Ad · problem and solution", titulo: "Lovanar ad", hice: "Problem-first hook, product in action and a branded close. In English." },
-  { poster: "../../media/poster-ad-2.jpg", video: "../../media/ad-lovanar-2.mp4", color: "magenta", tipo: "Ad · self-care", titulo: "Lovanar ad #2", hice: "Emotional angle, serif type and product shots. In English." },
-  { poster: "../../media/poster-1.jpg", video: "../../media/edit-20.mp4", color: "cyan", tipo: "Biographical storytelling", titulo: "Rockefeller's childhood", hice: "Archive photos, titles, narrative pacing and music." },
-  { poster: "../../media/poster-2.jpg", video: "../../media/edit-13.mp4", color: "violet", tipo: "Illustrated storytelling", titulo: "Procrastination isn't laziness", hice: "Animated collage, emphasis titles and sound design." },
-  { poster: "../../media/poster-4.jpg", video: "../../media/edit-18.mp4", color: "violet", tipo: "Talking head", titulo: "How to become a video editor in 2025", hice: "Dynamic captions, silence-free cuts, icons and B-roll." },
-  { poster: "../../media/poster-3.jpg", video: "../../media/edit-9.mp4", color: "cyan", tipo: "Podcast + cinematic B-roll", titulo: "The power of the pause", hice: "Podcast cut with cinematic scenes, in-scene captions and warm color." }
+  { poster: "../../media/poster-opinion.jpg", video: "../../media/opinion.mp4", color: "magenta", tipo: "Talking head · opinion", titulo: "The money behind a party", hice: "Cuts, keyword captions, on-screen figures and supporting cut-outs. In Spanish." },
+  { poster: "../../media/poster-canales.jpg", video: "../../media/canales.mp4", color: "cyan", tipo: "Kinetic typography", titulo: "3 YouTube channels", hice: "Kinetic text alternating with the camera. In English." },
+  { poster: "../../media/poster-patinetes.jpg", video: "../../media/patinetes.mp4", color: "violet", tipo: "Product ad", titulo: "Black Friday e-scooters", hice: "Fast pacing, captions, logos, animated search bar and price tag. In Spanish." },
+  { poster: "../../media/poster-looks.jpg", video: "../../media/looks.mp4", color: "magenta", tipo: "Fashion · lifestyle", titulo: "3 holiday looks", hice: "Title card per look, captions, zooms and a closing question. In Spanish." },
+  { poster: "../../media/poster-correos.jpg", video: "../../media/correos.mp4", color: "cyan", tipo: "Talking head · business", titulo: "The two-email rule", hice: "Captions, animated cards and highlighted screenshots. In English." },
+  { poster: "../../media/poster-bourbon.jpg", video: "../../media/bourbon.mp4", color: "violet", tipo: "Ad · subscription", titulo: "Bourbon to your door", hice: "Captions, product labels and a call-to-action end card. In English." }
 ];
 const EXTRAS = [
-  { poster: "../../media/poster-carton.jpg", video: "../../media/carton.mp4", color: "magenta", tipo: "Comedy sketch", titulo: "The milk carton", hice: "Confessional interviews with lower thirds, a flashback and per-scene color." },
-  { poster: "../../media/poster-6.jpg", video: "../../media/edit-18-mg2.mp4", color: "violet", tipo: "Kinetic typography", titulo: "The biggest mistake", hice: "Kinetic text, transitions and strong contrast." },
-  { poster: "../../media/poster-viaje.jpg", video: "../../media/edit-viaje.mp4", color: "cyan", tipo: "Montage · 16:9", titulo: "Travel montage", hice: "Mask transitions, split screens and cuts on the beat.", horizontal: true }
+  { poster: "../../media/poster-ad-1.jpg", video: "../../media/ad-lovanar-1.mp4", color: "magenta", tipo: "Ad · problem and solution", titulo: "Lovanar ad", hice: "Problem-first hook, product in action and a branded close. In English." },
+  { poster: "../../media/poster-1.jpg", video: "../../media/edit-20.mp4", color: "cyan", tipo: "Biographical storytelling", titulo: "Rockefeller's childhood", hice: "Archive photos, titles, narrative pacing and music." },
+  { poster: "../../media/poster-2.jpg", video: "../../media/edit-13.mp4", color: "violet", tipo: "Illustrated storytelling", titulo: "Procrastination isn't laziness", hice: "Animated collage, emphasis titles and sound design." }
 ];
 /* ========================================== */
 

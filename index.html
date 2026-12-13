@@ -245,8 +245,8 @@ p { margin: 0; }
 /* Trabajos */
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.5vw, 32px); }
 @media (max-width: 820px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* Extras: dos verticales + uno 16:9 a la misma altura (3.16 = 16/9 ÷ 9/16) */
-.grid-extra { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 3.16fr); }
+/* Extras: tres verticales */
+.grid-extra { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .subhead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 32px; margin: clamp(48px, 6vw, 72px) 0 24px; }
 .subhead h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.75rem; text-transform: uppercase; letter-spacing: .01em; }
 @media (max-width: 820px) {
@@ -453,7 +453,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="grid" id="grid"></div>
       <div class="subhead">
         <h3>Más trabajos</h3>
-        <span class="mono">Anuncio · motion · 16:9</span>
+        <span class="mono">Anuncio · storytelling · motion</span>
       </div>
       <div class="grid grid-extra" id="grid-extra"></div>
     </div>
@@ -533,17 +533,17 @@ const TXT_COPIAR = "Copiar", TXT_COPIADO = "Copiado";
 const VIDEO_PRESENTACION = "media/presentacion.mp4";
 // Trabajos. Pon el nombre del MP4 en "video" cuando lo tengas en /media.
 const TRABAJOS = [
-  { poster: "media/poster-ad-1.jpg", video: "media/ad-lovanar-1.mp4", tipo: "Anuncio · problema y solución", titulo: "Anuncio para Lovanar", hice: "Gancho con el problema, producto en acción y cierre con la marca. En inglés." },
-  { poster: "media/poster-1.jpg", video: "media/edit-20.mp4", tipo: "Storytelling biográfico", titulo: "La infancia de Rockefeller", hice: "Fotos de archivo, rótulos, ritmo narrativo y música." },
-  { poster: "media/poster-4.jpg", video: "media/edit-18.mp4", tipo: "Talking head", titulo: "Cómo ser editor de video en 2025", hice: "Subtítulos dinámicos, cortes sin silencios, íconos y B-roll." },
-  { poster: "media/poster-carton.jpg", video: "media/carton.mp4", tipo: "Sketch de comedia", titulo: "El cartón de leche", hice: "Entrevistas con rótulos, flashback y color por escena." },
-  { poster: "media/poster-3.jpg", video: "media/edit-9.mp4", tipo: "Podcast + B-roll cinematográfico", titulo: "El poder de la pausa", hice: "Podcast mezclado con escenas de cine, subtítulos en escena y color cálido." },
-  { poster: "media/poster-2.jpg", video: "media/edit-13.mp4", tipo: "Storytelling ilustrado", titulo: "La procrastinación no es pereza", hice: "Collage animado, títulos con énfasis y diseño sonoro." }
+  { poster: "media/poster-opinion.jpg", video: "media/opinion.mp4", tipo: "Talking head · opinión", titulo: "El dinero detrás de un partido", hice: "Cortes, subtítulos con palabras clave, cifras en pantalla y recortes de apoyo." },
+  { poster: "media/poster-canales.jpg", video: "media/canales.mp4", tipo: "Motion tipográfico", titulo: "3 canales de YouTube", hice: "Texto cinético que alterna con la cámara. En inglés." },
+  { poster: "media/poster-patinetes.jpg", video: "media/patinetes.mp4", tipo: "Anuncio de producto", titulo: "Black Friday de patinetes", hice: "Ritmo rápido, subtítulos, logos, buscador animado y precio en pantalla." },
+  { poster: "media/poster-looks.jpg", video: "media/looks.mp4", tipo: "Moda · lifestyle", titulo: "3 looks navideños", hice: "Rótulos por look, subtítulos, zooms y cierre con pregunta." },
+  { poster: "media/poster-correos.jpg", video: "media/correos.mp4", tipo: "Talking head · negocios", titulo: "La regla de los dos correos", hice: "Subtítulos, tarjetas animadas y capturas resaltadas. En inglés." },
+  { poster: "media/poster-bourbon.jpg", video: "media/bourbon.mp4", tipo: "Anuncio · suscripción", titulo: "Bourbon a domicilio", hice: "Subtítulos, rótulos de producto y cierre con llamado a la acción. En inglés." }
 ];
 const EXTRAS = [
-  { poster: "media/poster-ad-2.jpg", video: "media/ad-lovanar-2.mp4", tipo: "Anuncio · autocuidado", titulo: "Anuncio para Lovanar 2", hice: "Ángulo emocional, tipografía serif y tomas de producto." },
-  { poster: "media/poster-6.jpg", video: "media/edit-18-mg2.mp4", tipo: "Motion tipográfico", titulo: "El mayor error", hice: "Texto cinético, transiciones y contraste fuerte." },
-  { poster: "media/poster-viaje.jpg", video: "media/edit-viaje.mp4", tipo: "Montaje · 16:9", titulo: "Montaje de viaje", hice: "Transiciones con máscara, cuadros divididos y ritmo con la música.", horizontal: true }
+  { poster: "media/poster-ad-1.jpg", video: "media/ad-lovanar-1.mp4", tipo: "Anuncio · problema y solución", titulo: "Anuncio para Lovanar", hice: "Gancho con el problema, producto en acción y cierre con la marca. En inglés." },
+  { poster: "media/poster-1.jpg", video: "media/edit-20.mp4", tipo: "Storytelling biográfico", titulo: "La infancia de Rockefeller", hice: "Fotos de archivo, rótulos, ritmo narrativo y música." },
+  { poster: "media/poster-2.jpg", video: "media/edit-13.mp4", tipo: "Storytelling ilustrado", titulo: "La procrastinación no es pereza", hice: "Collage animado, títulos con énfasis y diseño sonoro." }
 ];
 /* ========================================== */
 
