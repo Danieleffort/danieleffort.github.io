@@ -451,11 +451,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <span class="mono">06 clips · formato 9:16</span>
       </div>
       <div class="grid" id="grid"></div>
-      <div class="subhead">
-        <h3>Más trabajos</h3>
-        <span class="mono">Anuncio · storytelling · motion</span>
-      </div>
-      <div class="grid grid-extra" id="grid-extra"></div>
     </div>
   </section>
 
@@ -535,13 +530,11 @@ const VIDEO_PRESENTACION = "media/presentacion.mp4";
 const TRABAJOS = [
   { poster: "media/poster-1.jpg", video: "media/edit-20.mp4", tipo: "Storytelling biográfico", titulo: "La infancia de Rockefeller", hice: "Fotos de archivo, rótulos, ritmo narrativo y música." },
   { poster: "media/poster-dipak-kardashian.jpg", video: "media/dipak-kardashian.mp4", tipo: "Talking head · entretenimiento", titulo: "Kim y Kanye", hice: "Recortes de los famosos, subtítulos con palabra destacada y cortes al ritmo del relato." },
-  { poster: "media/poster-opinion.jpg", video: "media/opinion.mp4", tipo: "Talking head · opinión", titulo: "El dinero detrás de un partido", hice: "Cortes, subtítulos con palabras clave, cifras en pantalla y recortes de apoyo." },
-  { poster: "media/poster-teto.jpg", video: "media/teto.mp4", tipo: "Marca personal", titulo: "Multifacético", hice: "Texto animado con palabras clave en color, marco sobre el clip y cierre con llamado a la acción. En español." },
   { poster: "media/poster-patinetes.jpg", video: "media/patinetes.mp4", tipo: "Anuncio de producto", titulo: "Black Friday de patinetes", hice: "Ritmo rápido, subtítulos, logos, buscador animado y precio en pantalla." },
   { poster: "media/poster-looks.jpg", video: "media/looks.mp4", tipo: "Moda · lifestyle", titulo: "3 looks navideños", hice: "Rótulos por look, subtítulos, zooms y cierre con pregunta." },
-  { poster: "media/poster-mrbeast.jpg", video: "media/mrbeast.mp4", tipo: "Animación · historia", titulo: "MrBeast Stole Your Girlfriend", hice: "Animación con subtítulos grandes y efectos de sonido. En inglés." }
-];
-const EXTRAS = [
+  { poster: "media/poster-teto.jpg", video: "media/teto.mp4", tipo: "Marca personal", titulo: "Multifacético", hice: "Texto animado con palabras clave en color, marco sobre el clip y cierre con llamado a la acción. En español." },
+  { poster: "media/poster-mrbeast.jpg", video: "media/mrbeast.mp4", tipo: "Animación · historia", titulo: "MrBeast Stole Your Girlfriend", hice: "Animación con subtítulos grandes y efectos de sonido. En inglés." },
+  { poster: "media/poster-opinion.jpg", video: "media/opinion.mp4", tipo: "Talking head · opinión", titulo: "El dinero detrás de un partido", hice: "Cortes, subtítulos con palabras clave, cifras en pantalla y recortes de apoyo." },
   { poster: "media/poster-ad-1.jpg", video: "media/ad-lovanar-1.mp4", tipo: "Anuncio · problema y solución", titulo: "Anuncio para Lovanar", hice: "Gancho con el problema, producto en acción y cierre con la marca. En inglés." },
   { poster: "media/poster-2.jpg", video: "media/edit-13.mp4", tipo: "Storytelling ilustrado", titulo: "La procrastinación no es pereza", hice: "Collage animado, títulos con énfasis y diseño sonoro." }
 ];
@@ -604,7 +597,6 @@ const render = (list, grid, offset) => list.forEach((t, i) => {
   grid.appendChild(fig);
 });
 render(TRABAJOS, document.getElementById("grid"), 0);
-render(EXTRAS, document.getElementById("grid-extra"), TRABAJOS.length);
 
 // Reproduce cada video solo mientras está en pantalla
 const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
